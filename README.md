@@ -4,15 +4,15 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=4000&pause=1500&color=38BDF8&center=true&vCenter=true&width=1000&lines=Software+Development+%7C+Web+Development+%7C+AI+%26+Automation+%7C+Open+Source"/>
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/Status-Student-2563EB?style=flat-square&logo=bookstack&logoColor=white"/>
 <img src="https://img.shields.io/github/followers/rezaariel?style=flat-square&color=38BDF8&label=Followers&logo=github"/>
 <img src="https://img.shields.io/github/stars/rezaariel?style=flat-square&color=E3B341&label=Stars&logo=github"/>
 <img src="https://img.shields.io/badge/Location-Indonesia-16A34A?style=flat-square&logo=googlemaps&logoColor=white"/>
-<img src="https://komarev.com/ghpvc/?username=rezaariel&style=flat-square&color=555555&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=rezaariel&style=flat-square&color=F472B6&label=PROFILE+VIEWS"/>
 
-<br/><br/>
+<br/>
 
 <a href="mailto:rezaaril671@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=flat-square&logo=gmail&logoColor=white"/>
@@ -167,16 +167,6 @@ _More certifications will be added as I continue learning._
 <br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=rezaariel&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rezaariel&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
 
 </div>
 
