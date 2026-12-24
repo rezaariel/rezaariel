@@ -1,37 +1,44 @@
 <div align="center">
 
-<<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:555555,100:FFFFFF&height=200&section=header&text=Reza%20Ariel&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:555555,100:FFFFFF&height=200&section=header&text=Reza%20Ariel%20Saputra&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer&descAlignY=58&descSize=18" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=4000&pause=1500&color=38BDF8&center=true&vCenter=true&width=1000&lines=Software+Development+%7C+Web+Development+%7C+AI+%26+Automation+%7C+Open+Source"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=4000&pause=1500&color=38BDF8&center=true&vCenter=true&width=1000&lines=Software+Development+%7C+Web+Development+%7C+AI+%26+Automation+%7C+Open+Source" />
+<img src="https://img.shields.io/badge/Status-Student-2563EB?style=flat-square&logo=bookstack&logoColor=white"/> <img src="https://img.shields.io/github/followers/rezaariel?style=flat-square&color=38BDF8&label=Followers&logo=github"/> <img src="https://img.shields.io/github/stars/rezaariel?style=flat-square&color=E3B341&label=Stars&logo=github"/> <img src="https://img.shields.io/badge/Location-Indonesia-16A34A?style=flat-square&logo=googlemaps&logoColor=white"/>
 
 <br/><br/>
 
+<a href="mailto:rezaaril671@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://discord.com/users/765484186739277824">
+<img src="https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+</a>
 <a href="https://github.com/rezaariel">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://instagram.com/rezaariell">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=rezaariel&style=flat-square&color=2563EB&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=rezaariel&style=flat-square&color=555555&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-## 👋 About Me
+## About Me
 
-I'm **Reza Ariel Saputra**, a Software Engineering student who enjoys exploring technology, developing applications, and bringing ideas to life through code.
+Hello! I'm **Reza Ariel Saputra**, a Software Engineering student from Indonesia with an interest in technology and software development.
+
+I enjoy exploring new technologies, experimenting with ideas, and building applications that can be useful in everyday life.
 
 - 💻 Interested in software and web development.
 - 🧠 Exploring Artificial Intelligence and automation.
-- ⚙️ Building personal projects and useful tools.
-- 🌱 Learning new technologies and improving my skills.
-- 🚀 Interested in open-source and innovative software.
+- ⚙️ Enjoy building personal projects and digital tools.
+- 🌱 Always learning and improving my programming skills.
+- 🚀 Interested in open-source software and innovative ideas.
 
 ---
 
@@ -45,7 +52,7 @@ I'm **Reza Ariel Saputra**, a Software Engineering student who enjoys exploring 
 
 ---
 
-## 🎯 Areas of Interest
+## Areas of Interest
 
 <div align="center">
 
@@ -59,13 +66,13 @@ I'm **Reza Ariel Saputra**, a Software Engineering student who enjoys exploring 
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%">
 
-### 🌌 Astronomy AI
+### Astronomy AI
 
 An experimental project exploring astronomy and artificial intelligence.
 
@@ -76,7 +83,7 @@ An experimental project exploring astronomy and artificial intelligence.
 </td>
 <td width="50%">
 
-### 🦀 CLI Todo Rust
+### CLI Todo Rust
 
 A lightweight command-line task management application built with Rust.
 
@@ -90,7 +97,45 @@ A lightweight command-line task management application built with Rust.
 
 ---
 
-## 🛠️ Tech Stack
+## Achievements
+
+A collection of certifications and achievements from courses, training programs, and competitions.
+
+<details>
+<summary><b>View My Certificates & Achievements</b></summary>
+
+<br/>
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+<img src="./certificates/internship.jpeg" width="100%" alt="Internship Certificate"/>
+<br/>
+<b>Internship</b>
+<br/>
+PT Titik Terang Kreatif · 2026
+</td>
+<td align="center" width="50%">
+<img src="./certificates/toeic.jpeg" width="100%" alt="TOEIC Certificate"/>
+<br/>
+<b>TOEIC</b>
+<br/>
+ETS · 2026
+</td>
+</tr>
+</table>
+
+</div>
+
+</details>
+
+_More certifications will be added as I continue learning._
+
+---
+
+## Tech Stack
 
 <div align="center">
 
@@ -106,7 +151,7 @@ A lightweight command-line task management application built with Rust.
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
 
@@ -126,7 +171,7 @@ A lightweight command-line task management application built with Rust.
 
 ---
 
-## 📈 Contribution Activity
+## Contribution Activity
 
 <div align="center">
 
@@ -141,6 +186,12 @@ A lightweight command-line task management application built with Rust.
 ### Thanks for visiting!
 
 _Building, learning, and improving — one project at a time._
+
+<br/>
+
+<a href="mailto:rezaaril671@gmail.com">Email</a> ·
+<a href="https://discord.com/users/765484186739277824">Discord</a> ·
+<a href="https://github.com/rezaariel">GitHub</a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:555555,100:FFFFFF&height=120&section=footer" width="100%"/>
 
