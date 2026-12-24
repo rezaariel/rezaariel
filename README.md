@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.gif" width="100%" alt="Anime Banner"/>
+<<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:555555,100:FFFFFF&height=200&section=header&text=Reza%20Ariel&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer&descAlignY=58&descSize=18" width="100%"/>
 
 <br/>
 
