@@ -34,11 +34,11 @@ Hello! I'm **Reza Ariel Saputra**, a Software Engineering student from Indonesia
 
 I enjoy exploring new technologies, experimenting with ideas, and building applications that can be useful in everyday life.
 
-- 💻 Interested in software and web development.
-- 🧠 Exploring Artificial Intelligence and automation.
-- ⚙️ Enjoy building personal projects and digital tools.
-- 🌱 Always learning and improving my programming skills.
-- 🚀 Interested in open-source software and innovative ideas.
+- Interested in software and web development.
+- Exploring Artificial Intelligence and automation.
+- Enjoy building personal projects and digital tools.
+- Always learning and improving my programming skills.
+- Interested in open-source software and innovative ideas.
 
 ---
 
@@ -173,7 +173,7 @@ _More certifications will be added as I continue learning._
 
 ### Thanks for visiting!
 
-_Building, learning, and improving — one project at a time._
+_Building, learning, and improving one project at a time._
 
 <br/>
 
