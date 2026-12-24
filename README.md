@@ -1,18 +1,89 @@
-# 💫 About Me:
-💻 Interested in software and web development<br>🛠️ Enjoy building tools and experimenting with new ideas<br>🧠 Exploring AI, automation, and open-source projects<br>🌱 Always learning something new
+# Reza Ariel Saputra
 
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hello%2C+I](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=20\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=600\&lines=Hello%2C+I)'m+Reza+Ariel+Saputra;Software+Developer;Building+Projects+and+Exploring+New+Ideas" /> \</p>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/users/765484186739277824) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/rezaariell/) 
-
-# 💻 Tech Stack:
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=rezaariel&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=rezaariel&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=rezaariel&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=rezaariel&style=flat-square&color=58A6FF&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=rezaariel\&style=flat-square\&color=58A6FF\&label=PROFILE+VIEWS)" />   \<img src="[https://img.shields.io/github/followers/rezaariel?style=flat-square&color=58A6FF&label=FOLLOWERS](https://img.shields.io/github/followers/rezaariel?style=flat-square\&color=58A6FF\&label=FOLLOWERS)" />   \<img src="[https://img.shields.io/github/stars/rezaariel?style=flat-square&color=58A6FF&label=STARS](https://img.shields.io/github/stars/rezaariel?style=flat-square\&color=58A6FF\&label=STARS)" /> \</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=rezaariel&icon=6&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About Me
+
+I'm Reza, a software development student who enjoys building applications, exploring new technologies, and turning ideas into real projects.
+
+- 💻 Interested in software and web development.
+- 🛠️ Enjoy building tools and experimenting with new ideas.
+- 🧠 Exploring AI, automation, and open-source projects.
+- 🌱 Always learning and improving my skills.
+- 🚀 Interested in creating useful software with simple and practical designs.
+
+## Education & Experience
+
+| Period  | Role / Program                      | Institution        |
+| :------ | :---------------------------------- | :----------------- |
+| Present | Software Engineering (RPL) Student  | SMKN 5 Kota Bekasi |
+| Ongoing | Personal Software Projects          | Independent        |
+| Ongoing | Exploring Programming & Open Source | Self-Learning      |
+
+## Areas of Interest
+
+| Area                    | Focus                                                     |
+| :---------------------- | :-------------------------------------------------------- |
+| Web Development         | Building websites and web applications                    |
+| Software Development    | Creating practical desktop and command-line tools         |
+| Artificial Intelligence | Exploring AI-powered applications                         |
+| Automation              | Developing tools to simplify everyday tasks               |
+| Open Source             | Learning from and contributing to the developer community |
+
+## Featured Projects
+
+### 🌌 Astronomy AI
+
+An AI-related astronomy project exploring the intersection of technology and space.
+
+[View Repository](https://github.com/rezaariel/-Astronomiyu)
+
+### 🦀 CLI Todo Rust
+
+A command-line todo application built with Rust.
+
+[View Repository](https://github.com/rezaariel/CLI-Todo-Rust)
+
+### 📋 E-Absensi
+
+A web-based attendance project developed with HTML.
+
+[View Repository](https://github.com/rezaariel/absensi)
+
+## Tech Stack
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,php,python,rust,git,github,vscode&perline=9](https://skillicons.dev/icons?i=html,css,js,php,python,rust,git,github,vscode\&perline=9)" />
+\</p>
+
+## GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=rezaariel&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=rezaariel\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rezaariel&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=rezaariel\&layout=compact\&theme=github_dark\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img width="90%" src="[https://streak-stats.demolab.com?user=rezaariel&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=rezaariel\&theme=github-dark-blue\&hide_border=true)" />
+\</p>
+
+## Contribution Activity
+
+\<p align="center">
+&#x20; \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=rezaariel&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=rezaariel\&theme=github-compact\&hide_border=true)" />
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Building, learning, and improving — one project at a time."\</i>
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/rezaariel](https://github.com/rezaariel)">GitHub\</a> ·
+&#x20; \<a href="[https://www.instagram.com/rezaariell/](https://www.instagram.com/rezaariell/)">Instagram\</a>
+\</p>
