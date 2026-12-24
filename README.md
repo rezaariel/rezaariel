@@ -21,7 +21,7 @@
 <img src="https://img.shields.io/badge/Discord-Connect-5865F2?style=flat-square&logo=discord&logoColor=white"/>
 </a>
 <a href="https://github.com/rezaariel">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-9BE9A8?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
 </div>
