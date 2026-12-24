@@ -42,7 +42,7 @@ I enjoy exploring new technologies, experimenting with ideas, and building appli
 
 ---
 
-## 🎓 Education & Experience
+## Education & Experience
 
 | Period  | Position                     | Organization       |
 | :------ | :--------------------------- | :----------------- |
@@ -101,7 +101,6 @@ A lightweight command-line task management application built with Rust.
 
 A collection of certifications and achievements from courses, training programs, and competitions.
 
-<details>
 <b>View My Certificates & Achievements</b>
 
 <br/>
@@ -111,7 +110,7 @@ A collection of certifications and achievements from courses, training programs,
 <table>
 <tr>
 <td align="center" width="50%">
-<img src="./certificates/internship.png" width="300" alt="Internship Certificate"/>
+<img src="certificates\internship.jpeg" width="300" alt="Internship Certificate"/>
 <br/>
 <b>Internship</b>
 <br/>
@@ -119,7 +118,7 @@ PT Titik Terang Kreatif · 2026
 </td>
 
 <td align="center" width="50%">
-<img src="./certificates/toeic.png" width="300" alt="TOEIC Certificate"/>
+<img src="certificates\toeic.jpeg" width="300" alt="TOEIC Certificate"/>
 <br/>
 <b>TOEIC</b>
 <br/>
@@ -129,8 +128,6 @@ ETS · 2026
 </table>
 
 </div>
-
-</details>
 
 _More certifications will be added as I continue learning._
 
