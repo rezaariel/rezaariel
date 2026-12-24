@@ -1,11 +1,10 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:06B6D4&height=200&section=header&text=Reza%20Ariel&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer&descAlignY=58&descSize=18" width="100%"/>
+<img src="./banner.gif" width="100%" alt="Anime Banner"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Software+Development;Exploring+AI+%26+Automation;Building+Something+Useful" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=4000&pause=1500&color=38BDF8&center=true&vCenter=true&width=1000&lines=Software+Development+%7C+Web+Development+%7C+AI+%26+Automation+%7C+Open+Source" />
 
 <br/><br/>
 
@@ -38,11 +37,11 @@ I'm **Reza Ariel Saputra**, a Software Engineering student who enjoys exploring 
 
 ## 🎓 Education & Experience
 
-| Period | Position | Organization |
-|:---|:---|:---|
+| Period  | Position                     | Organization       |
+| :------ | :--------------------------- | :----------------- |
 | Present | Software Engineering Student | SMKN 5 Kota Bekasi |
-| Ongoing | Independent Developer | Personal Projects |
-| Ongoing | Programming & Technology | Self-Learning |
+| Ongoing | Independent Developer        | Personal Projects  |
+| Ongoing | Programming & Technology     | Self-Learning      |
 
 ---
 
@@ -141,8 +140,8 @@ A lightweight command-line task management application built with Rust.
 
 ### Thanks for visiting!
 
-*Building, learning, and improving — one project at a time.*
+_Building, learning, and improving — one project at a time._
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:06B6D4&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:555555,100:FFFFFF&height=120&section=footer" width="100%"/>
 
 </div>
