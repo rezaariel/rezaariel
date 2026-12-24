@@ -6,23 +6,23 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Status-Student-2563EB?style=flat-square&logo=bookstack&logoColor=white"/> <img src="https://img.shields.io/github/followers/rezaariel?style=flat-square&color=38BDF8&label=Followers&logo=github"/> <img src="https://img.shields.io/github/stars/rezaariel?style=flat-square&color=E3B341&label=Stars&logo=github"/> <img src="https://img.shields.io/badge/Location-Indonesia-16A34A?style=flat-square&logo=googlemaps&logoColor=white"/>
+<img src="https://img.shields.io/badge/Status-Student-2563EB?style=flat-square&logo=bookstack&logoColor=white"/>
+<img src="https://img.shields.io/github/followers/rezaariel?style=flat-square&color=38BDF8&label=Followers&logo=github"/>
+<img src="https://img.shields.io/github/stars/rezaariel?style=flat-square&color=E3B341&label=Stars&logo=github"/>
+<img src="https://img.shields.io/badge/Location-Indonesia-16A34A?style=flat-square&logo=googlemaps&logoColor=white"/>
+<img src="https://komarev.com/ghpvc/?username=rezaariel&style=flat-square&color=555555&label=PROFILE+VIEWS"/>
 
 <br/><br/>
 
 <a href="mailto:rezaaril671@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=flat-square&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://discord.com/users/765484186739277824">
-<img src="https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+<img src="https://img.shields.io/badge/Discord-Connect-5865F2?style=flat-square&logo=discord&logoColor=white"/>
 </a>
 <a href="https://github.com/rezaariel">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white"/>
 </a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=rezaariel&style=flat-square&color=555555&label=PROFILE+VIEWS"/>
 
 </div>
 
@@ -102,7 +102,7 @@ A lightweight command-line task management application built with Rust.
 A collection of certifications and achievements from courses, training programs, and competitions.
 
 <details>
-<summary><b>View My Certificates & Achievements</b></summary>
+<b>View My Certificates & Achievements</b>
 
 <br/>
 
@@ -111,14 +111,15 @@ A collection of certifications and achievements from courses, training programs,
 <table>
 <tr>
 <td align="center" width="50%">
-<img src="./certificates/internship.jpeg" width="100%" alt="Internship Certificate"/>
+<img src="./certificates/internship.png" width="300" alt="Internship Certificate"/>
 <br/>
 <b>Internship</b>
 <br/>
 PT Titik Terang Kreatif · 2026
 </td>
+
 <td align="center" width="50%">
-<img src="./certificates/toeic.jpeg" width="100%" alt="TOEIC Certificate"/>
+<img src="./certificates/toeic.png" width="300" alt="TOEIC Certificate"/>
 <br/>
 <b>TOEIC</b>
 <br/>
@@ -175,7 +176,7 @@ _More certifications will be added as I continue learning._
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rezaariel&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rezaariel&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
 
 </div>
 
