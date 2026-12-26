@@ -154,7 +154,7 @@ _More certifications will be added as I continue learning._
 <div align="center">
 
 <a href="https://github.com/rezaariel">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rezaariel&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rezaariel&layout=compact&theme=tokyonight&hide_border=true"/>
 </a>
 
 <a href="https://github.com/rezaariel">
