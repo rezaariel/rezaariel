@@ -179,7 +179,7 @@ _Building, learning, and improving one project at a time._
 <!-- footer -->
 <a href="mailto:rezaaril671@gmail.com">Email</a> ·
 <a href="https://discord.com/users/765484186739277824">Discord</a> ·
-<a href="https://github.com/rezaariel">GitHub</a>
+<a href="https://www.instagram.com/rezaariell/">Instagram</a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:555555,100:FFFFFF&height=120&section=footer" width="100%"/>
 
