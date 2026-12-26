@@ -20,8 +20,8 @@
 <a href="https://discord.com/users/765484186739277824">
 <img src="https://img.shields.io/badge/Discord-Connect-5865F2?style=flat-square&logo=discord&logoColor=white"/>
 </a>
-<a href="https://github.com/rezaariel">
-<img src="https://img.shields.io/badge/GitHub-Follow-9BE9A8?style=flat-square&logo=github&logoColor=white"/>
+<a href="https://www.instagram.com/rezaariell/">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white"/>
 </a>
 
 </div>
