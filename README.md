@@ -139,11 +139,11 @@ _More certifications will be added as I continue learning._
 
 **Languages & Development**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,python,rust&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,php,python,rust,cpp&theme=dark"/>
 
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=git,github,zed,antigravity&theme=dark"/>
 
 </div>
 
