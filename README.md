@@ -153,12 +153,12 @@ _More certifications will be added as I continue learning._
 
 <div align="center">
 
-<a href="https://github.com">
+<a href="https://github.com/rezaariel">
   <img height="165" src="https://vercel.app"/>
 </a>
 
-<a href="https://github.com">
-  <img height="170" src="https://vercel.app"/>
+<a href="https://github.com/rezaariel">
+  <img height="165" src="https://vercel.app"/>
 </a>
 
 <br/>
