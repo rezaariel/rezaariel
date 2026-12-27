@@ -143,7 +143,7 @@ _More certifications will be added as I continue learning._
 
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,zed,antigravity&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
 
 </div>
 
