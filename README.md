@@ -153,23 +153,19 @@ _More certifications will be added as I continue learning._
 
 <div align="center">
 
-<a href="https://github.com/rezaariel">
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rezaariel&theme=tokyonight"/>
+<a href="https://github.com">
+  <img height="165" src="https://vercel.app"/>
 </a>
 
-<a href="https://github.com/rezaariel">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rezaariel&layout=compact&theme=tokyonight&hide_border=true"/>
+<a href="https://github.com">
+  <img height="170" src="https://vercel.app"/>
 </a>
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=rezaariel&theme=tokyonight&hide_border=true"/>
+<img width="75%" src="https://demolab.com"/>
 
 </div>
-
----
-
-<div align="center">
 
 ### Thanks for visiting!
 
