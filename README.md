@@ -169,6 +169,8 @@ _More certifications will be added as I continue learning._
 
 ### Thanks for visiting!
 
+<div align="center">
+
 _Building, learning, and improving one project at a time._
 
 <br/>
