@@ -174,7 +174,7 @@ _More certifications will be added as I continue learning._
 _Building, learning, and improving one project at a time._
 
 <br/>
-<!-- footer -->
+<!--  footer  -->
 <a href="mailto:rezaaril671@gmail.com">Email</a> ·
 <a href="https://discord.com/users/765484186739277824">Discord</a> ·
 <a href="https://www.instagram.com/rezaariell/">Instagram</a>
