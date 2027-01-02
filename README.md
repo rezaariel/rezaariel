@@ -114,7 +114,7 @@ A collection of certifications and achievements from courses, training programs,
 <br/>
 <b>Internship</b>
 <br/>
-PT Titik Terang Kreatif · 2026
+PT. Titik Terang Kreatif · 2026
 </td>
 
 <td align="center" width="50%">
@@ -149,7 +149,7 @@ _More certifications will be added as I continue learning._
 
 ---
 
-## GitHub Statistics
+## GitHub StatisticsS
 
 <div align="center">
 
